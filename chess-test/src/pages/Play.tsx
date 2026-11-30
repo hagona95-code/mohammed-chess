@@ -1,3 +1,10 @@
+import Board from "../components/Board";
+
 export default function Play() {
-  return <h2>لعب</h2>;
+  return (
+    <div>
+      <h2>لعب</h2>
+      <Board />
+    </div>
+  );
 }
